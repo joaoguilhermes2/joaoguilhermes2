@@ -52,13 +52,11 @@ Busco constantemente aprimorar meus conhecimentos, explorar novas tecnologias e 
 
 <div align="center">
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=joaoguilhermes2&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=joaoguilhermes2&theme=github_dark" alt="Estatísticas do GitHub"/>
 
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoguilhermes2&layout=compact&theme=github_dark&hide_border=true"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joaoguilhermes2&theme=github_dark" alt="Linguagens mais utilizadas"/>
 
-</div>
-
-<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaoguilhermes2&theme=github_dark" alt="Histórico de contribuições"/>
 
   <img width="70%" src="https://streak-stats.demolab.com?user=joaoguilhermes2&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub Streak"/>
 
@@ -72,11 +70,19 @@ Busco constantemente aprimorar meus conhecimentos, explorar novas tecnologias e 
 <div align="center">
 
   <a href="https://github.com/joaoguilhermes2/Ativ_Senac_Ecommerce">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaoguilhermes2&repo=Ativ_Senac_Ecommerce&theme=github_dark&hide_border=true"/>
+    <img src="https://img.shields.io/badge/E--commerce-161B22?style=for-the-badge&logo=github&logoColor=58A6FF"/>
   </a>
 
   <a href="https://github.com/joaoguilhermes2/Automacao_OBI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaoguilhermes2&repo=Automacao_OBI&theme=github_dark&hide_border=true"/>
+    <img src="https://img.shields.io/badge/Automação_OBI-161B22?style=for-the-badge&logo=python&logoColor=58A6FF"/>
+  </a>
+
+  <a href="https://github.com/joaoguilhermes2/Calculadora_Python">
+    <img src="https://img.shields.io/badge/Calculadora_Python-161B22?style=for-the-badge&logo=python&logoColor=58A6FF"/>
+  </a>
+
+  <a href="https://github.com/joaoguilhermes2/SiteFilmesJS">
+    <img src="https://img.shields.io/badge/Site_de_Filmes-161B22?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
   </a>
 
 </div>
