@@ -58,7 +58,8 @@ Busco constantemente aprimorar meus conhecimentos, explorar novas tecnologias e 
 
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaoguilhermes2&theme=github_dark" alt="Histórico de contribuições"/>
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=joaoguilhermes2&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=joaoguilhermes2&theme=github-dark-blue&hide_border=true&locale=pt_BR&starting_year=2026" alt="GitHub Streak"/>
+
 
 </div>
 
